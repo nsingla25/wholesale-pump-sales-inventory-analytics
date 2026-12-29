@@ -1,0 +1,11 @@
+Total Revenue = SUM(orders[subtotal])
+
+Total Cost = SUMX(orders, orders[quantity] * RELATED(products[unit_cost]))
+
+Gross Profit = [Total Revenue] - [Total Cost]
+
+Gross Margin % = DIVIDE([Gross Profit], [Total Revenue], 0)
+
+Overdue Amount = CALCULATE(SUM(orders[total_amount]), orders[payment_status] IN {"Pending", "Overdue"})
+
+Stockout SKUs = CALCULATE(COUNTROWS(inventory), inventory[current_stock] < RELATED(products[reorder_level]))
