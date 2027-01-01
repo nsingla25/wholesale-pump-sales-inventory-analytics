@@ -16,3 +16,7 @@ An end-to-end Data Analytics project analyzing sales, inventory health, seasonal
 1. **Data Generation & Cleaning (`generate_and_clean_data.py`):** Generates 15,000+ transaction records across 120+ SKUs, introduces realistic messy data (missing dates, duplicates), cleans them, and exports normalized CSVs.
 2. **Database & SQL Analysis (`sql_queries.sql`):** Loads data into MySQL (`products`, `dealers`, `orders`, `inventory`) and runs analytical queries for monthly growth, dead stock, and overdue receivables.
 3. **Dashboarding (`dax_measures.txt`):** Key DAX measures powering KPI cards, margin analysis, and stock-out risk tables in Power BI.
+
+## Dashboard Preview
+![Sales & Seasonal Trends](dashboard_page1.png)
+![Inventory & Dealer Risk](dashboard_page2.png)
